@@ -1,0 +1,212 @@
+2026-05-21T12:40:35.990+05:30  INFO 25732 --- [student-service] [main] c.e.s.StudentServiceApplication          : Starting StudentServiceApplication using Java 21.0.10 with PID 25732 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\student-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\student-service)
+2026-05-21T12:40:36.040+05:30 DEBUG 25732 --- [student-service] [main] c.e.s.StudentServiceApplication          : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-05-21T12:40:36.045+05:30  INFO 25732 --- [student-service] [main] c.e.s.StudentServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T12:40:39.145+05:30  WARN 25732 --- [student-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-05-21T12:40:39.150+05:30  WARN 25732 --- [student-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-05-21T12:40:39.996+05:30 DEBUG 25732 --- [student-service] [main] c.e.s.security.JwtAuthFilter             : Filter 'jwtAuthFilter' configured for use
+2026-05-21T12:40:41.447+05:30  WARN 25732 --- [student-service] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T12:40:41.456+05:30  WARN 25732 --- [student-service] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-05-21T12:40:44.691+05:30  WARN 25732 --- [student-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-21T12:40:45.580+05:30  WARN 25732 --- [student-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3318f30e-9a1e-4e1b-80ab-efe2882e8206
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-21T12:40:46.168+05:30  INFO 25732 --- [student-service] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@71b01319, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@16fa28eb, org.springframework.security.web.context.SecurityContextHolderFilter@7e7e34ef, org.springframework.security.web.header.HeaderWriterFilter@3d28c0af, org.springframework.web.filter.CorsFilter@28fdce67, org.springframework.security.web.authentication.logout.LogoutFilter@2abe5132, com.edulink.studentservice.security.JwtAuthFilter@456aa471, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@35c646b5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6351efa6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@24c9a52a, org.springframework.security.web.session.SessionManagementFilter@5fe5f2f0, org.springframework.security.web.access.ExceptionTranslationFilter@529a2d6f, org.springframework.security.web.access.intercept.AuthorizationFilter@38ebf8dc]
+2026-05-21T12:40:46.878+05:30  WARN 25732 --- [student-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-21T12:40:47.751+05:30  INFO 25732 --- [student-service] [main] c.e.s.StudentServiceApplication          : Started StudentServiceApplication in 14.323 seconds (process running for 15.188)
+2026-05-21T12:54:44.055+05:30  INFO 25732 --- [student-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T12:54:44.110+05:30  INFO 25732 --- [student-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 43 ms
+2026-05-21T12:54:44.235+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:54:44.235+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:54:44.425+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:44.425+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:44.436+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:44.436+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:44.455+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:54:44.455+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:54:48.857+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:54:48.865+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:48.872+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:48.876+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:54:48.955+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:54:48.968+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:48.970+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:48.971+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:54:50.464+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /student/available-courses
+2026-05-21T12:54:50.480+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:50.483+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:50.485+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Secured GET /student/available-courses
+2026-05-21T12:54:50.643+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /student/available-courses
+2026-05-21T12:54:50.660+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:54:50.663+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:54:50.666+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /student/available-courses
+2026-05-21T12:55:00.102+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /student/enroll
+2026-05-21T12:55:00.109+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:00.109+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:00.116+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /student/enroll
+2026-05-21T12:55:02.746+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:02.755+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-5] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:02.755+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-5] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:02.766+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:02.845+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:02.855+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:02.855+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:02.855+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:23.057+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /student/available-courses
+2026-05-21T12:55:23.065+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:23.065+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:23.073+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /student/available-courses
+2026-05-21T12:55:23.196+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /student/available-courses
+2026-05-21T12:55:23.207+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:23.207+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:23.207+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /student/available-courses
+2026-05-21T12:55:25.445+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:25.460+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:25.463+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:25.465+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:25.537+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:25.548+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:25.552+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:25.554+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:31.116+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:31.126+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:31.135+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:31.141+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:31.240+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:55:31.255+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:31.264+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:31.271+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:55:33.707+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /student/my-grades/assignments
+2026-05-21T12:55:33.735+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:33.735+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:33.743+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /student/my-grades/assignments
+2026-05-21T12:55:34.275+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /student/my-grades/assignments
+2026-05-21T12:55:34.285+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:55:34.294+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:55:34.300+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /student/my-grades/assignments
+2026-05-21T12:57:11.855+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:57:11.875+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:57:11.881+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:57:11.885+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:57:12.073+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:57:12.096+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:57:12.105+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:57:12.118+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:57:15.371+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:57:15.384+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:57:15.388+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:57:15.389+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:57:15.455+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:57:15.468+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:57:15.470+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:57:15.470+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:59:08.795+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:59:08.804+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:59:08.804+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:59:08.816+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:59:08.980+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /student/courses
+2026-05-21T12:59:09.000+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:59:09.008+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:59:09.017+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-8] o.s.security.web.FilterChainProxy        : Secured GET /student/courses
+2026-05-21T12:59:10.396+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /student/my-grades/assignments
+2026-05-21T12:59:10.408+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:59:10.417+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:59:10.418+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /student/my-grades/assignments
+2026-05-21T12:59:10.504+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /student/my-grades/assignments
+2026-05-21T12:59:10.517+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: token parsed successfully, subject=arif@gmail.com, role=STUDENT
+2026-05-21T12:59:10.525+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] c.e.s.security.JwtAuthFilter             : JWT filter: authentication set for arif@gmail.com with role STUDENT
+2026-05-21T12:59:10.532+05:30 DEBUG 25732 --- [student-service] [http-nio-8082-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /student/my-grades/assignments
+2026-05-21T13:10:19.285+05:30  WARN 25732 --- [student-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on PUT request for "http://localhost:8761/eureka/apps/STUDENT-SERVICE/localhost:student-service:8082": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:19.330+05:30  WARN 25732 --- [student-service] [DiscoveryClient-HeartbeatExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on PUT request for "http://localhost:8761/eureka/apps/STUDENT-SERVICE/localhost:student-service:8082": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:19.330+05:30 ERROR 25732 --- [student-service] [DiscoveryClient-HeartbeatExecutor-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_STUDENT-SERVICE/localhost:student-service:8082 - was unable to send heartbeat!
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$3.execute(EurekaHttpClientDecorator.java:92) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.sendHeartBeat(EurekaHttpClientDecorator.java:89) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.renew(DiscoveryClient.java:845) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient$HeartbeatThread.run(DiscoveryClient.java:1402) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-21T13:10:19.416+05:30  WARN 25732 --- [student-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:19.437+05:30  WARN 25732 --- [student-service] [DiscoveryClient-CacheRefreshExecutor-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on GET request for "http://localhost:8761/eureka/apps/delta": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:39.090+05:30  WARN 25732 --- [student-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on POST request for "http://localhost:8761/eureka/apps/STUDENT-SERVICE": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:39.090+05:30  WARN 25732 --- [student-service] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_STUDENT-SERVICE/localhost:student-service:8082 - registration failed Cannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-21T13:10:39.090+05:30  WARN 25732 --- [student-service] [DiscoveryClient-InstanceInfoReplicator-%d] c.n.discovery.InstanceInfoReplicator     : There was a problem with the instance info replicator
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$1.execute(EurekaHttpClientDecorator.java:59) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.register(EurekaHttpClientDecorator.java:56) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.register(DiscoveryClient.java:828) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator.run(InstanceInfoReplicator.java:125) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.InstanceInfoReplicator$2.run(InstanceInfoReplicator.java:105) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-21T13:10:42.163+05:30  WARN 25732 --- [student-service] [SpringApplicationShutdownHook] c.n.d.s.t.d.RetryableEurekaHttpClient    : Request execution failed with message: I/O error on DELETE request for "http://localhost:8761/eureka/apps/STUDENT-SERVICE/localhost:student-service:8082": Connect to http://localhost:8761 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: getsockopt
+2026-05-21T13:10:42.163+05:30 ERROR 25732 --- [student-service] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_STUDENT-SERVICE/localhost:student-service:8082 - de-registration failedCannot execute request on any known server
+
+com.netflix.discovery.shared.transport.TransportException: Cannot execute request on any known server
+	at com.netflix.discovery.shared.transport.decorator.RetryableEurekaHttpClient.execute(RetryableEurekaHttpClient.java:112) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator$2.execute(EurekaHttpClientDecorator.java:74) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.SessionedEurekaHttpClient.execute(SessionedEurekaHttpClient.java:76) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.shared.transport.decorator.EurekaHttpClientDecorator.cancel(EurekaHttpClientDecorator.java:71) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.unregister(DiscoveryClient.java:919) ~[eureka-client-2.0.3.jar:2.0.3]
+	at com.netflix.discovery.DiscoveryClient.shutdown(DiscoveryClient.java:900) ~[eureka-client-2.0.3.jar:2.0.3]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeDestroyMethods(InitDestroyAnnotationBeanPostProcessor.java:415) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeDestruction(InitDestroyAnnotationBeanPostProcessor.java:239) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:202) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.run(DisposableBeanAdapter.java:195) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.cloud.context.scope.GenericScope$BeanLifecycleWrapper.destroy(GenericScope.java:389) ~[spring-cloud-context-4.1.4.jar:4.1.4]
+	at org.springframework.cloud.context.scope.GenericScope.destroy(GenericScope.java:136) ~[spring-cloud-context-4.1.4.jar:4.1.4]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1202) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1195) ~[spring-beans-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1186) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1147) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:174) ~[spring-boot-3.2.5.jar:3.2.5]
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1093) ~[spring-context-6.1.6.jar:6.1.6]
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:145) ~[spring-boot-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:114) ~[spring-boot-3.2.5.jar:3.2.5]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+

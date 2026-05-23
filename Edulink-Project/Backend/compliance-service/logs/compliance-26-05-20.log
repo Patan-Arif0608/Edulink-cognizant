@@ -1,0 +1,15 @@
+26-05-20 08:43:49 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.10 with PID 20964 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service)
+26-05-20 08:43:49 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-05-20 08:43:49 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-05-20 08:43:58 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-05-20 08:44:03 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 15.987 seconds (process running for 16.923)
+26-05-20 21:17:15 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.10 with PID 11872 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service)
+26-05-20 21:17:15 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-05-20 21:17:15 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-05-20 21:17:20 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-05-20 21:17:23 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 8.346 seconds (process running for 8.803)
+26-05-20 22:11:31 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.10 with PID 15988 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service)
+26-05-20 22:11:31 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-05-20 22:11:31 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-05-20 22:11:40 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-05-20 22:11:46 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 16.588 seconds (process running for 17.486)

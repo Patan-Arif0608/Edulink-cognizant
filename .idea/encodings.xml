@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/attendance-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/compliance-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/config-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/course-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/eureka-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/exam-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/identity-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Edulink-Project/Backend/student-service/src/main/java" charset="UTF-8" />
+  </component>
+</project>

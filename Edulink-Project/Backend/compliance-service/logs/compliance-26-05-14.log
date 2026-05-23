@@ -1,0 +1,39 @@
+26-04-28 22:15:17 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.2 with PID 27836 (C:\Users\2479791\Desktop\module\compliance-service-v2\target\classes started by 2479791 in C:\Users\2479791\Desktop\module\compliance-service-v2)
+26-04-28 22:15:17 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-04-28 22:15:17 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-04-28 22:15:35 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-04-28 22:15:49 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 33.99 seconds (process running for 34.944)
+26-04-28 22:56:19 [http-nio-8086-exec-5] ERROR c.e.c.exception.GlobalExceptional - Token in valid [500] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Internal server error: No static resource compliance/identity/usersStatus.","data":null}]
+26-04-28 22:56:20 [http-nio-8086-exec-6] ERROR c.e.c.exception.GlobalExceptional - Token in valid [500] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Internal server error: No static resource compliance/identity/usersStatus.","data":null}]
+26-04-28 22:58:21 [http-nio-8086-exec-2] ERROR c.e.c.exception.GlobalExceptional - Token in valid [500] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Internal server error: No static resource compliance/identity/usersStatus.","data":null}]
+26-04-28 22:58:21 [http-nio-8086-exec-6] ERROR c.e.c.exception.GlobalExceptional - Token in valid [500] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Internal server error: No static resource compliance/identity/usersStatus.","data":null}]
+26-04-28 22:59:10 [http-nio-8086-exec-4] ERROR c.e.c.exception.GlobalExceptional - Token in valid [403] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Access denied","data":null}]
+26-04-28 22:59:10 [http-nio-8086-exec-9] ERROR c.e.c.exception.GlobalExceptional - Token in valid [403] during [GET] to [http://IDENTITY-SERVICE/compliance/identity/usersStatus] [SchoolClient#getUsers()]: [{"success":false,"message":"Access denied","data":null}]
+26-05-14 09:01:15 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.10 with PID 10860 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service)
+26-05-14 09:01:15 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-05-14 09:01:15 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-05-14 09:01:21 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-05-14 09:01:24 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 10.341 seconds (process running for 10.891)
+26-05-14 09:32:57 [http-nio-8086-exec-2] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/board/usersStatus.
+26-05-14 09:32:57 [http-nio-8086-exec-1] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/board/usersStatus.
+26-05-14 09:33:06 [http-nio-8086-exec-3] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:07 [http-nio-8086-exec-4] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:12 [http-nio-8086-exec-5] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:12 [http-nio-8086-exec-6] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:13 [http-nio-8086-exec-8] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:13 [http-nio-8086-exec-9] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:16 [http-nio-8086-exec-10] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:17 [http-nio-8086-exec-7] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:19 [http-nio-8086-exec-2] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/getAllSchool.
+26-05-14 09:33:30 [http-nio-8086-exec-1] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/create-school.
+26-05-14 09:33:40 [http-nio-8086-exec-3] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/allRules.
+26-05-14 09:33:40 [http-nio-8086-exec-4] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/allRules.
+26-05-14 09:33:42 [http-nio-8086-exec-5] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/board/usersStatus.
+26-05-14 09:33:42 [http-nio-8086-exec-6] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/board/usersStatus.
+26-05-14 09:37:27 [http-nio-8086-exec-9] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/create-school.
+26-05-14 09:41:57 [http-nio-8086-exec-7] ERROR c.e.c.exception.GlobalExceptional - Token in valid No static resource compliance/undefined/compliance-service/compliance/create-school.
+26-05-14 21:47:59 [main] INFO  c.e.c.ComplianceServiceApplication - Starting ComplianceServiceApplication using Java 21.0.10 with PID 5428 (C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service\target\classes started by 2479911 in C:\Users\2479911\Downloads\Edulink-Project\Edulink-Project\Backend\compliance-service)
+26-05-14 21:47:59 [main] DEBUG c.e.c.ComplianceServiceApplication - Running with Spring Boot v3.2.6, Spring v6.1.8
+26-05-14 21:47:59 [main] INFO  c.e.c.ComplianceServiceApplication - No active profile set, falling back to 1 default profile: "default"
+26-05-14 21:48:09 [main] DEBUG c.e.c.config.JwtFilter - Filter 'jwtFilter' configured for use
+26-05-14 21:48:15 [main] INFO  c.e.c.ComplianceServiceApplication - Started ComplianceServiceApplication in 17.749 seconds (process running for 18.805)
